@@ -1,0 +1,43 @@
+DANGDUT SKILLS - FREE-TO-USE LICENSE (draft, not legal advice)
+
+Copyright (c) Mizunari_P. All rights reserved.
+Official source (the only authorized place to download): https://github.com/FujiwaraSora-tha/Claude-Skill-DangDut-Koplo-Music-Maker
+Contact / permission requests: open an Issue in the repository above.
+
+1. WHAT YOU MAY DO (free of charge)
+   - Download this skill free of charge from the official repository above and use it.
+   - Use the files it creates for you (for example .mid and .ustx files, lyrics, melodies)
+     for any purpose, including commercial use. No credit or attribution is required.
+   - Share or repost a link to the official repository, or talk about the skill
+     (sharing / reposting such a link or mention is NOT considered copying).
+
+2. WHAT YOU MAY NOT DO
+   - Sell, resell, rent, or charge for this skill or any of its files.
+   - Modify, edit, adapt, translate, or create derivative versions of the skill files.
+   - Copy or redistribute the skill files, in whole or in part, from anywhere other than
+     the official repository above (for example re-uploading the files elsewhere,
+     bundling them with other products, or sending the files directly to others).
+   - Remove or change this license or the copyright notice.
+   Making the copies needed to install and run the skill for your own use is allowed.
+
+3. CREDIT FOR THE STYLE SOURCE
+   The style rules are general observations derived from analysis of five MIDI
+   transcriptions by mizunari_p of existing songs. The skill contains no melody, note
+   sequence, or lyric from those songs and must never be used to reproduce them.
+
+4. NO WARRANTY
+   The skill is provided "as is", without warranty of any kind. The author is not liable
+   for any damage or claim arising from its use. You are responsible for checking that
+   your own output does not copy existing works.
+
+5. TERMINATION
+   Using the skill in breach of section 2 ends your right to use it.
+
+----------------------------------------------------------------------------------------
+สรุปภาษาไทย (ฉบับร่าง ไม่ใช่คำปรึกษาทางกฎหมาย)
+- ดาวน์โหลดและใช้ฟรี จาก repo ทางการของเจ้าของเท่านั้น
+- เพลง/ไฟล์ที่สกิลสร้าง (.mid, .ustx, เนื้อร้อง, ทำนอง) ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต
+- แชร์หรือรีโพสต์ลิงก์ repo ได้ ไม่ถือเป็นการทำซ้ำ
+- ห้ามขายต่อ ห้ามดัดแปลง/แก้ไข ห้ามทำซ้ำหรือแจกจ่ายไฟล์สกิลจากที่อื่นนอกจาก repo ของเจ้าของ
+- ขออนุญาตกรณีอื่น ติดต่อผ่าน Issues ใน repo
+- สไตล์มาจากการวิเคราะห์ไฟล์ MIDI 5 ไฟล์ที่ mizunari_p แกะ ห้ามใช้สกิลทำซ้ำเพลงเดิม
