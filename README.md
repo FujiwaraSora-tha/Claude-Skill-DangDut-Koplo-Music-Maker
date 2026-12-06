@@ -61,7 +61,7 @@ LICENSE.txt
 
 ## 🙏 Credits
 
-The style rules are derived from analysis of five MIDI transcriptions of existing songs by **mizunari_p**. The skills contain no melody, note sequence or lyric from those songs and must never be used to reproduce them.
+The style rules are derived from analysis of five MIDI transcriptions of existing songs by **Mizunari_P** https://www.youtube.com/@Mizunari_P_R , https://www.youtube.com/@Mizunari_P2 . The skills contain no melody, note sequence or lyric from those songs and must never be used to reproduce them.
 
 ## 📜 License
 
